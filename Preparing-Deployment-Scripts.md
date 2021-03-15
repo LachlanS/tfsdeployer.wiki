@@ -22,9 +22,10 @@ When TFS Deployer is notified of a build quality status change, it will download
 
 Here is an example script to deploy website files from the drop location to the local machine:
 
-    $Destination = "C:\Program Files\Foo\Web\"
-    New-Item -ItemType Directory -Path $Destination -Force
-    Get-ChildItem -Path $Destination | Remove-Item -Recurse -Force
-    $Source = Join-Path -Path $TfsDeployerBuildDetail.DropLocation -ChildPath PublishedWebsites\FooWeb
-    Get-ChildItem -Path $Source | Copy-Item -Destination $Destination -Recurse -Force
-
+```powershell
+$Destination = "C:\Program Files\Foo\Web\"
+New-Item -ItemType Directory -Path $Destination -Force
+Get-ChildItem -Path $Destination | Remove-Item -Recurse -Force
+$Source = Join-Path -Path $TfsDeployerBuildDetail.DropLocation -ChildPath PublishedWebsites\FooWeb
+Get-ChildItem -Path $Source | Copy-Item -Destination $Destination -Recurse -Force
+```

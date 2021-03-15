@@ -6,4 +6,4 @@ The way it works is that when TFS Deployer starts up, the service subscribes to 
 
 The deployment mapping file lists out each of the servers and what that server should do in the event that a build is transitioned from quality state to another. What happens is encapsulated in a PowerShell script file (*.ps1) and once that script file is identified TFS Deployer will instantiate a PowerShell host environment and execute the script (7).
 
-![](Introducting TFS Deployer_TFSDeployerDiagram.gif)
+[[/images/Introducting TFS Deployer_TFSDeployerDiagram.gif]]
